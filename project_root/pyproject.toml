@@ -1,0 +1,17 @@
+[project]
+name = "modular_visual_localization"
+version = "0.1.0"
+description = "Modular visual localization scaffolding for KITTI"
+readme = "docs/README.md"
+requires-python = ">=3.8"
+
+[tool.poetry.dependencies]
+python = ">=3.8"
+numpy = "^1.25"
+opencv-python = "^4.8"
+scipy = "^1.11"
+matplotlib = "^3.8"
+pyyaml = "^6.0"
+
+[tool.poetry.dev-dependencies]
+pytest = "^7.4"

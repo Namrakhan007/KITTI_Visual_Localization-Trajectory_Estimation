@@ -1,0 +1,6 @@
+# KITTI sequence configuration template
+sequence: 00
+frame_start: 0
+frame_end: 1000
+camera: cam0
+calib_file: ''  # path to calibration file
