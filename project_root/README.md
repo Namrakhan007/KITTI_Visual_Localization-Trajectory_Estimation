@@ -7,7 +7,7 @@ This project implements a robust stereo visual odometry system designed for auto
 - **Stereo Feature Tracking**: Robust detection and matching of ORB features across stereo pairs and consecutive frames.
 - **Geometric Pose Estimation**: Perspective-n-Point (PnP) solver with RANSAC outlier rejection for reliable frame-to-frame motion estimation.
 - **Trajectory Smoothing**: Sliding window optimization that enforces motion continuity constraints to reduce high-frequency noise and jitter.
-- **Global Optimization**: Pose Graph Optimization (PGO) backend using g2o to correct accumulated drift and ensure global trajectory consistency.
+- **Global Optimization**: Pose Graph Optimization (PGO) backend using SciPy nonlinear least-squares to correct accumulated drift and ensure global trajectory consistency.
 - **Visualization & Analysis**: Comprehensive tools for generating 2D/3D trajectory plots and statistical comparisons.
 
 ## Prerequisites
@@ -56,7 +56,7 @@ python scripts/run_kitti.py --kitti_dir "C:\SEM_3\AutonomousDriving\Project\2011
 
 Upon successful execution, the system generates the following outputs in the `results/` directory:
 
-- **Trajectory Files** (TUM format):
+- **Trajectory Files** (KITTI format: 3×4 pose matrix per line):
   - `traj_est.txt`: Raw visual odometry trajectory.
   - `traj_smooth.txt`: Locally smoothed trajectory.
   - `traj_pgo.txt`: Globally optimized trajectory (PGO).
